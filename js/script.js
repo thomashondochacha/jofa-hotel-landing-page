@@ -100,7 +100,6 @@
     const em = $("#ciEmail");
     em.textContent = s.email;
     em.href = "mailto:" + s.email;
-    $("#ciWebsite").textContent = s.website;
     $("#ciFb").href = s.facebook;
     $("#ciIg").href = s.instagram;
     $("#ciWa").href = "https://wa.me/" + s.whatsapp;

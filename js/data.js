@@ -30,7 +30,6 @@
     phone: "0759 196 745",
     email: "info@hoteljofa.co.ke",
     address: "A1, Suba Kuria, Migori County, Kenya",
-    website: "hoteljofa.co.ke",
     facebook: "https://www.facebook.com/hoteljofa",
     instagram: "https://www.instagram.com/hoteljofa",
     heroHeading: "Comfort, Elegance & Genuine African Hospitality.",

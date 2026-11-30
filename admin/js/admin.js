@@ -897,7 +897,6 @@
           <div class="form-field"><label>Phone</label><input id="sf_phone" value="${s.phone}" /></div>
           <div class="form-field"><label>Email</label><input id="sf_email" value="${s.email}" /></div>
           <div class="form-field full"><label>Address</label><input id="sf_address" value="${s.address}" /></div>
-          <div class="form-field"><label>Website</label><input id="sf_website" value="${s.website}" /></div>
           <div class="form-field"><label>WhatsApp (intl, no +)</label><input id="sf_wa" value="${s.whatsapp}" /></div>
           <div class="form-field"><label>Facebook URL</label><input id="sf_fb" value="${s.facebook}" /></div>
           <div class="form-field"><label>Instagram URL</label><input id="sf_ig" value="${s.instagram}" /></div>
@@ -914,7 +913,6 @@
         phone: $("#sf_phone").value.trim(),
         email: $("#sf_email").value.trim(),
         address: $("#sf_address").value.trim(),
-        website: $("#sf_website").value.trim(),
         whatsapp: $("#sf_wa").value.trim(),
         facebook: $("#sf_fb").value.trim(),
         instagram: $("#sf_ig").value.trim(),
