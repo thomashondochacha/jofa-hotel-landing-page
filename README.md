@@ -61,3 +61,8 @@ Edit image URLs in admin dashboard (Gallery/Rooms/News/Menu) or in `js/data.js` 
 - HTTPS hosting and monitoring
 
 Frontend-only admin authentication and localStorage are not suitable for production.
+---
+
+**Author:** Thomas Hondo Chacha — Software Engineer  
+**Website:** https://thomashondochacha.co.ke  
+**Email:** info@thomashondochacha.co.ke
